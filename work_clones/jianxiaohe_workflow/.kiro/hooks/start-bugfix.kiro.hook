@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "启动BUG修复",
+  "description": "一键启动BUG修复模式，自动处理 bugs.md 中所有标记为[待修]的BUG",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "pwsh -ExecutionPolicy Bypass -File \".\\automation\\orchestrator_v2.ps1\" -Mode bugfix",
+    "timeout": 0
+  }
+}

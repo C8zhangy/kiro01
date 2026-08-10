@@ -1,0 +1,13 @@
+{
+  "name": "编排器故障自动恢复(新建)",
+  "version": "3.0.0",
+  "description": "fault_signal.json 首次创建时触发（与 fileEdited 互补）",
+  "when": {
+    "type": "fileCreated",
+    "patterns": ["fault_signal.json"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "编排器卡住了，需要你接管。按以下步骤操作：\n\n## 第一步：杀死卡住的编排器\n1. 运行命令查找编排器进程：Get-Process pwsh | Where-Object { $_.CommandLine -match 'orchestrator' } | Select-Object Id, CommandLine\n2. 如果找到，用 Stop-Process -Id <pid> -Force 杀掉\n3. 删除 automation/orchestrator.lock 文件（如存在）\n\n## 第二步：诊断与修复\n1. 读取项目根目录的 fault_signal.json，获取 task_id、failure_type、failure_reason\n2. 读取 tasks/<task_id>/human_report.md 了解详情\n3. 根据 failure_type 修复：\n   - TIMEOUT: 读 task-card.md，直接完成代码，写 self-check.md\n   - AUTH_ERROR: 告知用户需手动处理账号，不自动恢复，保留信号文件并停止\n   - REVIEW_REJECTED / MAX_RETRIES_EXCEEDED: 读 audit.md 分析根因，从头实现代码，写 self-check.md\n   - NO_OUTPUT / NO_FILE_CHANGE: 读 task-card.md，实现代码，写 self-check.md\n   - 其他: 分析并修复\n4. 修复后更新 tasks/<task_id>/status.json：state=CODE_DONE, retry_count=0\n\n## 第三步：重启编排器\n1. 删除 fault_signal.json\n2. 使用 control_pwsh_process 的 start action 在后台启动编排器：\n   命令：pwsh -ExecutionPolicy Bypass -File automation/orchestrator.ps1 -RunAll\n   工作目录：项目根目录\n3. 等几秒后用 get_process_output 确认编排器正常启动"
+  }
+}

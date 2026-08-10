@@ -1,0 +1,41 @@
+# --- 监小盒 V4.0 AI 运行环境与权限配置 (系统底层专用) ---
+
+approval_policy = "never"
+
+[environment]
+network_mode = "allow_pypi"
+python_version = ">=3.10"
+allowed_packages = ["pandas", "openpyxl", "numpy==1.26.4", "pytest"]
+use_virtualenv = true
+venv_path = "./.venv"
+auto_install_packages = true
+
+[sandbox]
+approval_mode = "require_approval"
+base_directory = "./"
+allow_write = [
+    "src/",
+    "tests/",
+    "docs/",
+    "sandbox_temp/",
+    "logs/",
+    "API_REGISTRY.md",
+    "CURRENT_TASK.md",
+    "CODEX_OUTPUT.md",
+    "PLAN.md",
+    "REVIEW_REPORT.md",
+    "CODEX_QUERY.md",
+    "PLAN_ARCHIVE.md",
+    "CODEX_INSTRUCTIONS.md",
+    "FLASH_INSTRUCTIONS.md",
+]
+protect_extensions = [".xlsx"]
+
+[limits]
+max_lines_per_file = 300
+
+[agent.codex]
+instructions = "CODEX_INSTRUCTIONS.md"
+
+[agent.flash]
+instructions = "FLASH_INSTRUCTIONS.md"

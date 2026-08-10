@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "编排器故障自动修复",
+  "description": "当编排器日志文件更新时，自动检查是否有故障需要修复。检测到超时、AUTH_ERROR、熔断等问题时自动执行恢复操作。",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "automation/logs/orchestrator_*.log"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "日志文件更新了。读取日志最后10行，快速判断：1) 如果包含\"失败，停止\"或\"NEED_HUMAN\"或\"熔断\"：自动读取对应步骤的status.json，判断failure_type，如果是TIMEOUT/误报AUTH_ERROR则执行resume.ps1恢复到合适状态并重启orchestrator_v2.ps1 -RunAll。2) 如果包含\"完成: 成功=22\"说明全部完成，输出祝贺。3) 其他情况不做任何操作（静默忽略）。注意：只在确认是可自动恢复的故障时才操作，真正的AUTH_ERROR（需要换账号）不要自动重试。"
+  }
+}

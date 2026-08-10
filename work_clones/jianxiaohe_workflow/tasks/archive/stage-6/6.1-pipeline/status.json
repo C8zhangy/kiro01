@@ -1,0 +1,185 @@
+{
+  "task_id": "6.1-pipeline",
+  "state": "NEED_HUMAN",
+  "current_agent": "orchestrator",
+  "current_step": "audit_done",
+  "retry_count": 0,
+  "max_retries": 3,
+  "started_at": "2026-05-24 06:29:32",
+  "updated_at": "2026-05-24 07:20:39",
+  "last_output_at": "2026-05-24 07:09:11",
+  "last_file_change_at": "2026-05-24 07:17:00",
+  "failure_type": "MAX_RETRIES_EXCEEDED",
+  "failure_reason": "审计拒绝 3 次",
+  "next_action": null,
+  "history": [
+    {
+      "reason": "init",
+      "to": "PLANNING",
+      "agent": "kiro-opus-4.6",
+      "time": "2026-05-24 06:29:32",
+      "from": null
+    },
+    {
+      "reason": "",
+      "to": "NEED_HUMAN",
+      "agent": "规划师",
+      "time": "2026-05-24 06:30:27",
+      "from": "PLANNING"
+    },
+    {
+      "reason": "第1次执行",
+      "to": "CODING",
+      "agent": "kiro-cli (Sonnet 4.6)",
+      "time": "2026-05-24 06:30:27",
+      "from": "NEED_HUMAN"
+    },
+    {
+      "reason": "",
+      "to": "NEED_HUMAN",
+      "agent": "kiro-cli (Sonnet 4.6)",
+      "time": "2026-05-24 06:38:15",
+      "from": "CODING"
+    },
+    {
+      "reason": "开始审计",
+      "to": "REVIEWING",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 06:38:16",
+      "from": "NEED_HUMAN"
+    },
+    {
+      "agent": "human",
+      "from": "REVIEWING",
+      "reason": "人工恢复",
+      "to": "PENDING",
+      "time": "2026-05-24 07:00:01"
+    },
+    {
+      "from": "PENDING",
+      "agent": "kiro-cli (Sonnet 4.6)",
+      "time": "2026-05-24 07:00:37",
+      "to": "CODING",
+      "reason": "第1次执行"
+    },
+    {
+      "from": "CODING",
+      "agent": "orchestrator",
+      "time": "2026-05-24 07:01:41",
+      "to": "CODE_DONE",
+      "reason": "执行完成"
+    },
+    {
+      "from": "CODE_DONE",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 07:01:41",
+      "to": "REVIEWING",
+      "reason": "开始审计"
+    },
+    {
+      "from": "REVIEWING",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 07:15:00",
+      "to": "done",
+      "reason": "CONDITIONAL_PASS - 0阻塞/5一般性"
+    },
+    {
+      "from": "done",
+      "agent": "审计员",
+      "time": "2026-05-24 07:05:42",
+      "to": "REVIEW_REJECTED",
+      "reason": "审计拒绝"
+    },
+    {
+      "from": "REVIEW_REJECTED",
+      "agent": "orchestrator",
+      "time": "2026-05-24 07:05:42",
+      "to": "FIXING",
+      "reason": "第1次返工"
+    },
+    {
+      "from": "FIXING",
+      "agent": "kiro-cli (Sonnet 4.6)",
+      "time": "2026-05-24 07:05:42",
+      "to": "CODING",
+      "reason": "第2次执行"
+    },
+    {
+      "from": "CODING",
+      "agent": "orchestrator",
+      "time": "2026-05-24 07:07:42",
+      "to": "CODE_DONE",
+      "reason": "执行完成"
+    },
+    {
+      "from": "CODE_DONE",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 07:07:42",
+      "to": "REVIEWING",
+      "reason": "开始审计"
+    },
+    {
+      "from": "REVIEWING",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 07:09:11",
+      "to": "done",
+      "reason": "CONDITIONAL_PASS - 0阻塞/4一般性"
+    },
+    {
+      "from": "done",
+      "agent": "审计员",
+      "time": "2026-05-24 07:10:30",
+      "to": "REVIEW_REJECTED",
+      "reason": "审计拒绝"
+    },
+    {
+      "from": "REVIEW_REJECTED",
+      "agent": "orchestrator",
+      "time": "2026-05-24 07:10:30",
+      "to": "FIXING",
+      "reason": "第2次返工"
+    },
+    {
+      "from": "FIXING",
+      "agent": "kiro-cli (Sonnet 4.6)",
+      "time": "2026-05-24 07:10:30",
+      "to": "CODING",
+      "reason": "第3次执行"
+    },
+    {
+      "from": "CODING",
+      "agent": "orchestrator",
+      "time": "2026-05-24 07:17:00",
+      "to": "CODE_DONE",
+      "reason": "执行完成"
+    },
+    {
+      "from": "REVIEWING",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 07:30:00",
+      "to": "done",
+      "reason": "CONDITIONAL_PASS - 0阻塞/4一般性"
+    },
+    {
+      "from": "done",
+      "agent": "审计员",
+      "time": "2026-05-24 07:20:39",
+      "to": "REVIEW_REJECTED",
+      "reason": "审计拒绝"
+    },
+    {
+      "from": "REVIEW_REJECTED",
+      "agent": "orchestrator",
+      "time": "2026-05-24 07:20:39",
+      "to": "FIXING",
+      "reason": "第3次返工"
+    },
+    {
+      "from": "FIXING",
+      "agent": "orchestrator",
+      "time": "2026-05-24 07:20:39",
+      "to": "NEED_HUMAN",
+      "reason": ""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[project]
+name = "镜合"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "双向文件夹同步工具"
+dependencies = [
+    "pywin32",
+    "send2trash",
+    "tomli_w",
+    "watchdog",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "perf: 大规模压力测试（需大磁盘空间和较长时间，默认跳过）",
+]

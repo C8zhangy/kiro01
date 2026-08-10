@@ -1,0 +1,56 @@
+# FileToFile 应用配置
+
+[sync]
+# 同步模式："auto"（实时自动） / "manual"（手动触发）
+mode = "auto"
+
+# 冲突处理策略："timestamp"（时间戳优先） / "ask"（用户选择）
+conflict_strategy = "timestamp"
+
+# 文件变更检测间隔（秒），watchdog 事件去抖动用
+debounce_seconds = 1.0
+
+# 单次同步失败率超过此阈值时中断（0.0~1.0）
+failure_threshold = 0.05
+
+# 同时复制文件数上限（防止卡死系统）
+max_concurrent_copies = 2
+
+# 大文件分块大小（字节），默认 4MB
+chunk_size = 4194304
+
+# 移动硬盘断开后探测恢复间隔（秒）
+reconnect_probe_interval = 5
+
+[paths]
+# 同步文件夹A（用户通过GUI设置）
+folder_a = ""
+
+# 同步文件夹B（用户通过GUI设置）
+folder_b = ""
+
+[delete]
+# 删除策略："recycle"（移入回收站） / "permanent"（直接删除）
+strategy = "recycle"
+
+[logging]
+# 日志级别："DEBUG" / "INFO" / "WARNING" / "ERROR"
+level = "INFO"
+
+# 日志文件最大大小（MB），超过后轮转
+max_size_mb = 10
+
+# 保留日志文件数量
+backup_count = 5
+
+[exclude]
+# 排除的文件/文件夹模式（glob 语法）
+patterns = [
+    "*.tmp",
+    "*.swp",
+    "~$*",
+    "*.镜合tmp",
+    "Thumbs.db",
+    ".DS_Store",
+    "desktop.ini",
+]

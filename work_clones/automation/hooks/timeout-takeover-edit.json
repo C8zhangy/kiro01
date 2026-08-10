@@ -1,0 +1,13 @@
+{
+  "name": "编排器超时接管(覆盖)",
+  "version": "3.0.0",
+  "description": "timeout_signal.json 覆盖写入时触发（与 fileCreated 互补）",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["timeout_signal.json"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "编排器中的 Agent 超时了，需要你接管。按以下步骤操作：\n\n## 第一步：杀死卡住的编排器\n1. 运行：Get-Process pwsh | Where-Object { $_.CommandLine -match 'orchestrator' } | Select-Object Id, CommandLine\n2. 如果找到，用 Stop-Process -Id <pid> -Force 杀掉\n3. 删除 automation/orchestrator.lock 文件（如存在）\n\n## 第二步：完成被超时中断的任务\n1. 读取项目根目录的 timeout_signal.json，获取 task_id、task_card 路径、partial_files\n2. 读取 task-card.md 理解完整任务要求\n3. 检查 partial_files 中已有代码的完成度\n4. 继续完成未完成的代码（写入 src/ 对应文件）\n5. 在 tasks/<task_id>/ 下写入 self-check.md\n6. 更新 tasks/<task_id>/status.json：state=CODE_DONE, retry_count=0\n\n## 第三步：重启编排器\n1. 删除 timeout_signal.json\n2. 使用 control_pwsh_process 的 start action 在后台启动编排器：\n   命令：pwsh -ExecutionPolicy Bypass -File automation/orchestrator.ps1 -RunAll\n   工作目录：项目根目录\n3. 等几秒后用 get_process_output 确认编排器正常启动"
+  }
+}

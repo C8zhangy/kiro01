@@ -1,0 +1,5 @@
+Pillow>=10.0
+pywin32
+watchdog
+send2trash
+tomli_w

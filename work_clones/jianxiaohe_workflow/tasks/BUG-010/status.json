@@ -1,0 +1,66 @@
+{
+  "task_id": "BUG-010",
+  "state": "DONE",
+  "current_agent": "orchestrator",
+  "current_step": "",
+  "retry_count": 0,
+  "max_retries": 3,
+  "started_at": "2026-05-24 12:43:57",
+  "updated_at": "2026-05-24 13:05:08",
+  "last_output_at": null,
+  "last_file_change_at": "2026-05-24 13:02:23",
+  "failure_type": null,
+  "failure_reason": null,
+  "next_action": null,
+  "history": [
+    {
+      "to": "PLANNING",
+      "time": "2026-05-24 12:43:57",
+      "agent": "kiro-opus-4.6",
+      "reason": "init",
+      "from": null
+    },
+    {
+      "to": "PLAN_READY",
+      "time": "2026-05-24 12:44:23",
+      "agent": "orchestrator",
+      "reason": "",
+      "from": "PLANNING"
+    },
+    {
+      "to": "CODING",
+      "time": "2026-05-24 12:44:23",
+      "agent": "codex (GPT 5.5)",
+      "reason": "第1次执行",
+      "from": "PLAN_READY"
+    },
+    {
+      "to": "CODE_DONE",
+      "time": "2026-05-24 13:02:23",
+      "agent": "orchestrator",
+      "reason": "执行完成",
+      "from": "CODING"
+    },
+    {
+      "to": "REVIEWING",
+      "time": "2026-05-24 13:02:23",
+      "agent": "codebuddy-glm-5.1",
+      "reason": "开始审计",
+      "from": "CODE_DONE"
+    },
+    {
+      "to": "REVIEW_PASSED",
+      "time": "2026-05-24 13:05:08",
+      "agent": "审计员",
+      "reason": "有条件通过",
+      "from": "REVIEWING"
+    },
+    {
+      "to": "DONE",
+      "time": "2026-05-24 13:05:08",
+      "agent": "orchestrator",
+      "reason": "BUG有条件修复",
+      "from": "REVIEW_PASSED"
+    }
+  ]
+}

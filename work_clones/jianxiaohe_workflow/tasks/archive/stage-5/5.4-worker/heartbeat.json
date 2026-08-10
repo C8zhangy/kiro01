@@ -1,0 +1,12 @@
+{
+  "task_id": "5.4-worker",
+  "agent": "审计员/codebuddy",
+  "pid": 20252,
+  "state": "TIMEOUT",
+  "started_at": "2026-05-24 06:24:32",
+  "last_output_at": null,
+  "last_file_change_at": null,
+  "last_heartbeat_at": "2026-05-24 06:29:32",
+  "stdout_tail": "(timeout after 300s)",
+  "stderr_tail": ""
+}

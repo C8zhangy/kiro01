@@ -1,0 +1,687 @@
+[
+  {
+    "name": "Agents.md",
+    "description": "结合卡帕西和第一性原理",
+    "language": "None",
+    "topics": [],
+    "stars": 2,
+    "size": 1,
+    "url": "https://github.com/mountopjh/Agents.md",
+    "files": [
+      {
+        "name": "AGENTS.md",
+        "type": "file",
+        "size": 2626
+      }
+    ],
+    "readmeSnippet": ""
+  },
+  {
+    "name": "automation",
+    "description": "三角色 AI 自动化编排框架 — 规划者/执行者/审计员协作开发，支持 Kiro、Codex、CodeBuddy 等多 Agent，内置状态机、失败自愈、IDE Hook 闭环、BUG 三级分诊。复制到任意项目即可用。",
+    "language": "PowerShell",
+    "topics": [],
+    "stars": 0,
+    "size": 48,
+    "url": "https://github.com/mountopjh/automation",
+    "files": [
+      {
+        "name": "README.md",
+        "type": "file",
+        "size": 5086
+      },
+      {
+        "name": "docs",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "hooks",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "install.ps1",
+        "type": "file",
+        "size": 4221
+      },
+      {
+        "name": "modules",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "orchestrator.ps1",
+        "type": "file",
+        "size": 49027
+      },
+      {
+        "name": "resume.ps1",
+        "type": "file",
+        "size": 2963
+      },
+      {
+        "name": "steering",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "watchdog-config.json",
+        "type": "file",
+        "size": 387
+      }
+    ],
+    "readmeSnippet": "# 三角色自动化编排系统\r\n\r\n> 可移植的 AI 多 Agent 协作开发框架。复制本文件夹到任何项目根目录下即可使用。\r\n\r\n## 快速开始\r\n\r\n### 1. 复制本文件夹到目标项目\r\n\r\n```\r\n你的项目/\r\n├── automation/          ← 复制本文件夹到这里\r\n├── src/                 ← 你的源代码\r\n├── tasks/               ← 自动生成（运行时创建）\r\n└── ...\r\n```\r\n\r\n### 2. 配置开发步骤\r\n\r\n编辑 `automation/docs/dev-steps/stages-index.js"
+  },
+  {
+    "name": "CPBank-2026",
+    "description": "央地流水-清理-分类",
+    "language": "None",
+    "topics": [],
+    "stars": 1,
+    "size": 0,
+    "url": "https://github.com/mountopjh/CPBank-2026",
+    "files": [],
+    "readmeSnippet": ""
+  },
+  {
+    "name": "Htmlbl",
+    "description": "",
+    "language": "JavaScript",
+    "topics": [],
+    "stars": 1,
+    "size": 35,
+    "url": "https://github.com/mountopjh/Htmlbl",
+    "files": [
+      {
+        "name": ".workbuddy",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "01ziliaoshouji.xlsx",
+        "type": "file",
+        "size": 6367
+      },
+      {
+        "name": "02gongjuxiazai.xlsx",
+        "type": "file",
+        "size": 5260
+      },
+      {
+        "name": "03zhengcezhinan.xlsx",
+        "type": "file",
+        "size": 5354
+      },
+      {
+        "name": "hexin.js",
+        "type": "file",
+        "size": 5180
+      },
+      {
+        "name": "index.html",
+        "type": "file",
+        "size": 2647
+      },
+      {
+        "name": "nav_with_10tags.xlsx",
+        "type": "file",
+        "size": 6367
+      },
+      {
+        "name": "shuju.js",
+        "type": "file",
+        "size": 2979
+      },
+      {
+        "name": "sousuo.js",
+        "type": "file",
+        "size": 1100
+      },
+      {
+        "name": "xuanran.js",
+        "type": "file",
+        "size": 5941
+      },
+      {
+        "name": "yangshi.css",
+        "type": "file",
+        "size": 9521
+      }
+    ],
+    "readmeSnippet": ""
+  },
+  {
+    "name": "human_workflow",
+    "description": "",
+    "language": "None",
+    "topics": [],
+    "stars": 1,
+    "size": 139,
+    "url": "https://github.com/mountopjh/human_workflow",
+    "files": [
+      {
+        "name": ".kiro",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "Human_workflow",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "config",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "docs",
+        "type": "dir",
+        "size": 0
+      }
+    ],
+    "readmeSnippet": ""
+  },
+  {
+    "name": "jianxiaohe_workflow",
+    "description": "监小盒开发工作来来来",
+    "language": "HTML",
+    "topics": [],
+    "stars": 1,
+    "size": 109396,
+    "url": "https://github.com/mountopjh/jianxiaohe_workflow",
+    "files": [
+      {
+        "name": ".agent",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": ".codebuddy",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": ".kiro",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "PROGRESS.md",
+        "type": "file",
+        "size": 4791
+      },
+      {
+        "name": "automation",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "build.bat",
+        "type": "file",
+        "size": 2934
+      },
+      {
+        "name": "build",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "config.toml",
+        "type": "file",
+        "size": 60
+      },
+      {
+        "name": "data",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "dist",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "prd_docs",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "pyproject.toml",
+        "type": "file",
+        "size": 169
+      },
+      {
+        "name": "scripts",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "settings.toml",
+        "type": "file",
+        "size": 190
+      },
+      {
+        "name": "src",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "status.md",
+        "type": "file",
+        "size": 169
+      },
+      {
+        "name": "tasks",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "templates_corporate.yaml",
+        "type": "file",
+        "size": 0
+      },
+      {
+        "name": "templates_personal.yaml",
+        "type": "file",
+        "size": 0
+      },
+      {
+        "name": "tests",
+        "type": "dir",
+        "size": 0
+      }
+    ],
+    "readmeSnippet": ""
+  },
+  {
+    "name": "jinghe",
+    "description": "两个文件夹同步",
+    "language": "Python",
+    "topics": [],
+    "stars": 1,
+    "size": 1685,
+    "url": "https://github.com/mountopjh/jinghe",
+    "files": [
+      {
+        "name": ".gitignore",
+        "type": "file",
+        "size": 301
+      },
+      {
+        "name": ".kiro",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "05_human_workflow",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "Human_workflow",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "PROGRESS.md",
+        "type": "file",
+        "size": 5447
+      },
+      {
+        "name": "START_HERE.md",
+        "type": "file",
+        "size": 1632
+      },
+      {
+        "name": "assets",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "build_exe.bat",
+        "type": "file",
+        "size": 1007
+      },
+      {
+        "name": "config",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "docs",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "pyproject.toml",
+        "type": "file",
+        "size": 350
+      },
+      {
+        "name": "requirements.txt",
+        "type": "file",
+        "size": 49
+      },
+      {
+        "name": "src",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "tasks",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "tests",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "tools",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "version_info.txt",
+        "type": "file",
+        "size": 977
+      },
+      {
+        "name": "执行者AI分配表.md",
+        "type": "file",
+        "size": 5020
+      },
+      {
+        "name": "镜合.spec",
+        "type": "file",
+        "size": 2917
+      }
+    ],
+    "readmeSnippet": ""
+  },
+  {
+    "name": "jixiaohe2026",
+    "description": "银行流水文件处理工具箱，清洗，分类，抽丝剥茧",
+    "language": "Python",
+    "topics": [],
+    "stars": 1,
+    "size": 153,
+    "url": "https://github.com/mountopjh/jixiaohe2026",
+    "files": [
+      {
+        "name": ".gitignore",
+        "type": "file",
+        "size": 558
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "size": 2672
+      },
+      {
+        "name": "bmob_client.py",
+        "type": "file",
+        "size": 6021
+      },
+      {
+        "name": "build_root_exe.bat",
+        "type": "file",
+        "size": 2676
+      },
+      {
+        "name": "crash_reporter.py",
+        "type": "file",
+        "size": 1550
+      },
+      {
+        "name": "data_manager.py",
+        "type": "file",
+        "size": 9159
+      },
+      {
+        "name": "main.py",
+        "type": "file",
+        "size": 61113
+      },
+      {
+        "name": "panels",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "query_engine.py",
+        "type": "file",
+        "size": 11469
+      },
+      {
+        "name": "requirements.txt",
+        "type": "file",
+        "size": 75
+      },
+      {
+        "name": "settings_manager.py",
+        "type": "file",
+        "size": 778
+      },
+      {
+        "name": "ui_panel.py",
+        "type": "file",
+        "size": 7925
+      },
+      {
+        "name": "ui_popup.py",
+        "type": "file",
+        "size": 7827
+      },
+      {
+        "name": "一键安装环境并配置.bat",
+        "type": "file",
+        "size": 513
+      },
+      {
+        "name": "一键打包exe.bat",
+        "type": "file",
+        "size": 1017
+      },
+      {
+        "name": "使用说明_walkthrough.md",
+        "type": "file",
+        "size": 3625
+      },
+      {
+        "name": "启动程序.bat",
+        "type": "file",
+        "size": 213
+      }
+    ],
+    "readmeSnippet": "# 纪小盒 - 银行BIN码查询\n\n这是一款专用于查询银行卡 BIN 码及其归属机构的跨平台本地化工具。支持以下核心功能：\n- 桌面悬浮窗快捷键查询（选中卡号一键弹出结果）\n- 历史查询数据大盘面板\n- Bmob 云端账号验证与数据双向同步\n- GitHub 自动检测与一键下载更新\n\n## 🚀 使用方法\n\n### 源码环境运行\n1. **安装环境**: 双击根目录下的 `一键安装环境并配置.bat` 脚本，它会自动创建虚拟环境并在 `venv` 中安装所需的全部 Python 依赖包。\n2. **运行程序**: 双击 `启动程序.bat` 即可启动应用，并在电脑系统托盘中找到纪小盒图标。\n\n"
+  },
+  {
+    "name": "Kiro_kezhuanzhai",
+    "description": "",
+    "language": "None",
+    "topics": [],
+    "stars": 1,
+    "size": 0,
+    "url": "https://github.com/mountopjh/Kiro_kezhuanzhai",
+    "files": [],
+    "readmeSnippet": ""
+  },
+  {
+    "name": "RulsForMe",
+    "description": "开发过程积累的规则",
+    "language": "None",
+    "topics": [],
+    "stars": 1,
+    "size": 14,
+    "url": "https://github.com/mountopjh/RulsForMe",
+    "files": [
+      {
+        "name": "RulsForMe.md",
+        "type": "file",
+        "size": 15934
+      }
+    ],
+    "readmeSnippet": ""
+  },
+  {
+    "name": "three-role-orchestrator",
+    "description": "三角色编排器，kiro cli opus4.6 sonnet4.6  codex cli  gpt5.5 codebuddy cli glm5.1 ",
+    "language": "PowerShell",
+    "topics": [],
+    "stars": 0,
+    "size": 66,
+    "url": "https://github.com/mountopjh/three-role-orchestrator",
+    "files": [
+      {
+        "name": ".gitignore",
+        "type": "file",
+        "size": 99
+      },
+      {
+        "name": "PROGRESS.md",
+        "type": "file",
+        "size": 329
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "size": 9984
+      },
+      {
+        "name": "SETUP.md",
+        "type": "file",
+        "size": 4410
+      },
+      {
+        "name": "START_HERE.md",
+        "type": "file",
+        "size": 2196
+      },
+      {
+        "name": "config.json",
+        "type": "file",
+        "size": 1877
+      },
+      {
+        "name": "docs",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "modules",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "orchestrator.ps1",
+        "type": "file",
+        "size": 45416
+      },
+      {
+        "name": "resume.ps1",
+        "type": "file",
+        "size": 3267
+      },
+      {
+        "name": "watchdog-config.json",
+        "type": "file",
+        "size": 368
+      }
+    ],
+    "readmeSnippet": "# 三角色自动化编排器 (Three-Role Orchestrator)\n\n> AI 多角色协作开发框架 — 规划师 → 执行者 → 审计员，全自动闭环\n\n## 概述\n\n三角色编排器将软件开发流程拆分为三个独立 AI 角色，通过文件系统交接，实现\"想清楚 → 写出来 → 验对了\"的自动化闭环：\n\n| 角色 | 职责 | 默认模型 |\n|------|------|---------|\n| **规划师** (Planner) | 拆任务、定接口、写验收标准 | Claude Opus 4.6 |\n| **执行者** (Executor) | 严格按任务卡写代码和测试 | GPT 5.5 / C"
+  },
+  {
+    "name": "wechat-file-sync",
+    "description": "把微信传输助手中的文件、图片、聊天记录下载本地归类整理，链接的公众号内容下载到本地",
+    "language": "None",
+    "topics": [],
+    "stars": 2,
+    "size": 0,
+    "url": "https://github.com/mountopjh/wechat-file-sync",
+    "files": [
+      {
+        "name": "README.md",
+        "type": "file",
+        "size": 143
+      }
+    ],
+    "readmeSnippet": "# wechat-file-sync\n把微信传输助手中的文件、图片、聊天记录下载本地归类整理，链接的公众号内容下载到本地\n"
+  },
+  {
+    "name": "workflow",
+    "description": "大总管、规划师、执行者、审计员。多身份AI开发工作���",
+    "language": "Python",
+    "topics": [],
+    "stars": 1,
+    "size": 98,
+    "url": "https://github.com/mountopjh/workflow",
+    "files": [
+      {
+        "name": ".gitignore",
+        "type": "file",
+        "size": 258
+      },
+      {
+        "name": "AGENTS.md",
+        "type": "file",
+        "size": 9520
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "size": 10141
+      },
+      {
+        "name": "bootstrap.bat",
+        "type": "file",
+        "size": 1349
+      },
+      {
+        "name": "bootstrap_reset.bat",
+        "type": "file",
+        "size": 2756
+      },
+      {
+        "name": "bus_setup",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "config",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "init_project.bat",
+        "type": "file",
+        "size": 3470
+      },
+      {
+        "name": "instructions",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "templates",
+        "type": "dir",
+        "size": 0
+      }
+    ],
+    "readmeSnippet": "# 通用 AI 协作开发工作流 V6.0\n\n> 规划师（规划）─ 执行者（执行）─ 审计员（审计）─ 大总管（总线） 四角协同  \n> 文件驱动通信 · `.tmp` 原子重命名 · 抗提示注入 · 3 次驳回熔断 · 第一性原理穿透  \n> 适用范围：任何项目（语言/技术栈无关）\n\n---\n\n## 0. 30 秒读懂\n\n1. 你写好三份输入文档放进 `<项目根>/docs/`：**PRD**（要解决什么）、**TECH_DESIGN**（用什么方案）、**EXECUTION_PLAN**（按环节+步骤的执行序列）。\n2. 双击 `bootstrap.bat` 投递首封触发信。\n3. **规划"
+  },
+  {
+    "name": "WPS_jixiaohe",
+    "description": "WPS表格插件",
+    "language": "None",
+    "topics": [],
+    "stars": 1,
+    "size": 0,
+    "url": "https://github.com/mountopjh/WPS_jixiaohe",
+    "files": [],
+    "readmeSnippet": ""
+  }
+]

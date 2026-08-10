@@ -1,0 +1,12 @@
+{
+  "task_id": "BUG-005",
+  "agent": "审计员/codebuddy",
+  "pid": 22300,
+  "state": "completed",
+  "started_at": "2026-05-24 10:12:20",
+  "last_output_at": null,
+  "last_file_change_at": null,
+  "last_heartbeat_at": "2026-05-24 10:13:42",
+  "stdout_tail": "- 第45-47行新增代码位置正确：config加载后、\"应用就绪\"日志前\n- 调用签名与 `init_logging(data_dir: Path, log_level: str)` 完全一致\n- 约束全部遵守：仅改 `app_entry_main.py`，未重构/扩展，未改接口签名\n- startup.log 逻辑未受影响\n- 阻塞性=0，一般性=0 → PASS",
+  "stderr_tail": ""
+}

@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build outputs and binaries
+dist/
+build/
+*.exe
+*.pkg
+*.dll
+*.so
+*.dylib
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and system files
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db

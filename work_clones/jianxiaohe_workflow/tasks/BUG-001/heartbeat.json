@@ -1,0 +1,12 @@
+{
+  "task_id": "BUG-001",
+  "agent": "审计员/codebuddy",
+  "pid": 7244,
+  "state": "completed",
+  "started_at": "2026-05-24 09:07:37",
+  "last_output_at": null,
+  "last_file_change_at": null,
+  "last_heartbeat_at": "2026-05-24 09:08:55",
+  "stdout_tail": "  - G1: `ensure_single_instance()` 调用超出任务卡范围\n  - G2: `_logging_level` 内冗余 `import logging`\n  - G3: except 末尾 `raise` 在 EXE 场景可能二次报错\n\n三项验收标准全部满足（try/except 包裹 ✅、messagebox 弹窗 ✅、延迟导入 ✅）。技术债务已追加至 PROGRESS.md。",
+  "stderr_tail": ""
+}

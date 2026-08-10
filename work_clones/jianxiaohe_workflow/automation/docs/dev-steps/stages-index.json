@@ -1,0 +1,159 @@
+{
+  "_comment": "步骤索引 — 编排器按此顺序执行。阶段切换时自动触发归档。",
+  "steps": [
+    {
+      "id": "1.1-skeleton",
+      "title": "项目骨架与配置加载",
+      "stage": 1,
+      "source": "stage-1-infrastructure.md",
+      "complexity": 2
+    },
+    {
+      "id": "1.2-logging",
+      "title": "日志系统",
+      "stage": 1,
+      "source": "stage-1-infrastructure.md",
+      "complexity": 2
+    },
+    {
+      "id": "1.3-sqlite",
+      "title": "SQLite初始化与原子写入",
+      "stage": 1,
+      "source": "stage-1-infrastructure.md",
+      "complexity": 2
+    },
+    {
+      "id": "1.4-mutex",
+      "title": "单例Mutex与文件占用检测",
+      "stage": 1,
+      "source": "stage-1-infrastructure.md",
+      "complexity": 2
+    },
+    {
+      "id": "2.1-excel-read",
+      "title": "Excel读取与工作表识别",
+      "stage": 2,
+      "source": "stage-2-io-layer.md",
+      "complexity": 2
+    },
+    {
+      "id": "2.2-column-id",
+      "title": "列识别与锚定",
+      "stage": 2,
+      "source": "stage-2-io-layer.md",
+      "complexity": 3
+    },
+    {
+      "id": "2.3-feature",
+      "title": "特征工程",
+      "stage": 2,
+      "source": "stage-2-io-layer.md",
+      "complexity": 3
+    },
+    {
+      "id": "2.4-kind-periodic",
+      "title": "户类识别与周期分析",
+      "stage": 2,
+      "source": "stage-2-io-layer.md",
+      "complexity": 3
+    },
+    {
+      "id": "3.1-bm25",
+      "title": "BM25检索通道",
+      "stage": 3,
+      "source": "stage-3-retrieval.md",
+      "complexity": 3
+    },
+    {
+      "id": "3.2-entity-periodic",
+      "title": "实体召回与周期召回通道",
+      "stage": 3,
+      "source": "stage-3-retrieval.md",
+      "complexity": 2
+    },
+    {
+      "id": "3.3-rrf",
+      "title": "RRF融合",
+      "stage": 3,
+      "source": "stage-3-retrieval.md",
+      "complexity": 2
+    },
+    {
+      "id": "3.4-topk-vote",
+      "title": "Top-K投票与信息提炼",
+      "stage": 3,
+      "source": "stage-3-retrieval.md",
+      "complexity": 3
+    },
+    {
+      "id": "4.1-sidecar-xlsx",
+      "title": "边车xlsx写入",
+      "stage": 4,
+      "source": "stage-4-output.md",
+      "complexity": 3
+    },
+    {
+      "id": "4.2-json-trace",
+      "title": "JSON trace输出",
+      "stage": 4,
+      "source": "stage-4-output.md",
+      "complexity": 2
+    },
+    {
+      "id": "4.3-dedup-intake",
+      "title": "去重引擎与样本入库",
+      "stage": 4,
+      "source": "stage-4-output.md",
+      "complexity": 3
+    },
+    {
+      "id": "5.1-main-window",
+      "title": "主窗口与分类打标面板",
+      "stage": 5,
+      "source": "stage-5-ui.md",
+      "complexity": 3
+    },
+    {
+      "id": "5.2-intake-panel",
+      "title": "样本入库面板",
+      "stage": 5,
+      "source": "stage-5-ui.md",
+      "complexity": 2
+    },
+    {
+      "id": "5.3-tray-guide",
+      "title": "系统托盘与首启引导",
+      "stage": 5,
+      "source": "stage-5-ui.md",
+      "complexity": 2
+    },
+    {
+      "id": "5.4-worker",
+      "title": "后台Worker与强中止",
+      "stage": 5,
+      "source": "stage-5-ui.md",
+      "complexity": 3
+    },
+    {
+      "id": "6.1-pipeline",
+      "title": "全流程Pipeline串联",
+      "stage": 6,
+      "source": "stage-6-integration.md",
+      "complexity": 3
+    },
+    {
+      "id": "6.2-security",
+      "title": "零出网扫描与安全加固",
+      "stage": 6,
+      "source": "stage-6-integration.md",
+      "complexity": 2
+    },
+    {
+      "id": "6.3-package",
+      "title": "PyInstaller打包与性能验证",
+      "stage": 6,
+      "source": "stage-6-integration.md",
+      "complexity": 2
+    }
+  ]
+}

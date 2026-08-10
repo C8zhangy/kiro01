@@ -1,0 +1,6 @@
+{
+  "_comment": "BUG修复步骤索引 — 由编排器 -Mode bugfix 使用。从 bugs.md 动态生成。",
+  "mode": "bugfix",
+  "source": "tasks/bugs.md",
+  "steps": []
+}

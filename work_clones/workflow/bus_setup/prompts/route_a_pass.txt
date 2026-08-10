@@ -1,0 +1,11 @@
+规划师，刚刚的审查结论是 [STATUS: PASS]。
+
+本次唤醒必读：
+- instructions/PLANNER_CORE.md
+- instructions/playbooks/PLANNER_PHASE1.md（含 ROUTE_A_PASS 归档段）
+- <项目根>/plan/PLAN_INDEX.md
+- <项目根>/docs/EXECUTION_PLAN.md
+
+按 PLANNER_PHASE1.md 的"ROUTE_A_PASS 专属：归档上一单"步骤执行：归档当前焦点 → 完成数 +1 → 检查是否环节最后一单（是则在 PLAN_INDEX 标注待打 tag）→ 取下一未发出工单 → 写新 CURRENT_TASK.md → 投递 TRIGGER_PHASE_2_EXECUTE.md。
+
+PASS 路径不读 EXECUTOR_OUTPUT、不读 REVIEW 正文。完成后停手等待。条件读 / 禁读 / 时间戳精度 / 铁律 → 见 CORE。

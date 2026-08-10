@@ -1,0 +1,157 @@
+{
+  "task_id": "BUG-003",
+  "state": "DONE",
+  "current_agent": "orchestrator",
+  "current_step": "",
+  "retry_count": 3,
+  "max_retries": 3,
+  "started_at": "2026-05-24 09:30:01",
+  "updated_at": "2026-05-24 09:37:56",
+  "last_output_at": "2026-05-24 09:32:35",
+  "last_file_change_at": "2026-05-24 09:36:10",
+  "failure_type": null,
+  "failure_reason": null,
+  "next_action": null,
+  "history": [
+    {
+      "time": "2026-05-24 09:30:01",
+      "reason": "init",
+      "agent": "kiro-opus-4.6",
+      "from": null,
+      "to": "PLANNING"
+    },
+    {
+      "time": "2026-05-24 09:30:35",
+      "reason": "",
+      "agent": "orchestrator",
+      "from": "PLANNING",
+      "to": "PLAN_READY"
+    },
+    {
+      "time": "2026-05-24 09:30:35",
+      "reason": "第1次执行",
+      "agent": "codex (GPT 5.5)",
+      "from": "PLAN_READY",
+      "to": "CODING"
+    },
+    {
+      "time": "2026-05-24 09:30:43",
+      "reason": "",
+      "agent": "",
+      "from": "CODING",
+      "to": "CODING"
+    },
+    {
+      "time": "2026-05-24 09:30:43",
+      "reason": "开始审计",
+      "agent": "codebuddy-glm-5.1",
+      "from": "CODING",
+      "to": "REVIEWING"
+    },
+    {
+      "time": "2026-05-24 09:30:43",
+      "reason": "第1次执行",
+      "agent": "codex (GPT 5.5)",
+      "from": "REVIEWING",
+      "to": "CODING"
+    },
+    {
+      "time": "2026-05-24 09:30:50",
+      "reason": "",
+      "agent": "",
+      "from": "CODING",
+      "to": "CODING"
+    },
+    {
+      "time": "2026-05-24 09:30:50",
+      "reason": "开始审计",
+      "agent": "codebuddy-glm-5.1",
+      "from": "CODING",
+      "to": "REVIEWING"
+    },
+    {
+      "time": "2026-05-24 09:30:50",
+      "reason": "第1次执行",
+      "agent": "codex (GPT 5.5)",
+      "from": "REVIEWING",
+      "to": "CODING"
+    },
+    {
+      "time": "2026-05-24 09:32:35",
+      "reason": "执行完成，自检通过",
+      "agent": "codex (GPT 5.5)",
+      "from": "CODING",
+      "to": "AUDITING"
+    },
+    {
+      "time": "2026-05-24 09:34:13",
+      "reason": "执行完成",
+      "agent": "orchestrator",
+      "from": "AUDITING",
+      "to": "CODE_DONE"
+    },
+    {
+      "time": "2026-05-24 09:34:13",
+      "reason": "开始审计",
+      "agent": "codebuddy-glm-5.1",
+      "from": "CODE_DONE",
+      "to": "REVIEWING"
+    },
+    {
+      "time": "2026-05-24 09:36:01",
+      "reason": "",
+      "agent": "审计员",
+      "from": "REVIEWING",
+      "to": "REVIEW_REJECTED"
+    },
+    {
+      "time": "2026-05-24 09:36:01",
+      "reason": "",
+      "agent": "orchestrator",
+      "from": "REVIEW_REJECTED",
+      "to": "FIXING"
+    },
+    {
+      "time": "2026-05-24 09:36:01",
+      "reason": "第2次执行",
+      "agent": "codex (GPT 5.5)",
+      "from": "FIXING",
+      "to": "CODING"
+    },
+    {
+      "time": "2026-05-24 09:36:10",
+      "reason": "执行完成",
+      "agent": "orchestrator",
+      "from": "CODING",
+      "to": "CODE_DONE"
+    },
+    {
+      "time": "2026-05-24 09:36:10",
+      "reason": "开始审计",
+      "agent": "codebuddy-glm-5.1",
+      "from": "CODE_DONE",
+      "to": "REVIEWING"
+    },
+    {
+      "time": "2026-05-24 09:36:57",
+      "reason": "审计通过",
+      "agent": "codebuddy-glm-5.1",
+      "from": "REVIEWING",
+      "to": "DONE"
+    },
+    {
+      "time": "2026-05-24 09:37:56",
+      "reason": "审计通过",
+      "agent": "审计员",
+      "from": "DONE",
+      "to": "REVIEW_PASSED"
+    },
+    {
+      "time": "2026-05-24 09:37:56",
+      "reason": "BUG已修复",
+      "agent": "orchestrator",
+      "from": "REVIEW_PASSED",
+      "to": "DONE"
+    }
+  ]
+}

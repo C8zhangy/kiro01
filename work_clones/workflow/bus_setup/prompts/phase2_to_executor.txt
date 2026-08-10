@@ -1,0 +1,10 @@
+【路径约定】<项目根> = workflow_template/ 的父目录。workflow 内只读不改。
+
+你是执行者。本次唤醒必读：
+- instructions/EXECUTOR_CORE.md
+- instructions/playbooks/EXECUTOR_PHASE2.md
+- <项目根>/CURRENT_TASK.md
+
+按 EXECUTOR_PHASE2.md 的标准动作序列执行（仅在工单 §3 授权清单内动手、§6 测试命令必须真实跑过且全绿、§3 红线打卡逐条给证据指针、§6 风险禁瞒 → 写 EXECUTOR_OUTPUT.md（.tmp→rename）→ 投递 TRIGGER_PHASE_3_AUDIT.md）。
+
+完成后停手等待。条件读 / 禁读 / 时间戳精度 / 铁律 → 见 CORE。

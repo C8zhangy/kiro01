@@ -1,0 +1,59 @@
+{
+  "project": {
+    "name": "监小盒",
+    "root": "g:\\60 AllProgram\\07_监小盒",
+    "workflow_dir": "automation",
+    "tasks_dir": "tasks",
+    "docs_dir": "automation/docs",
+    "dev_steps_dir": "automation/docs/dev-steps"
+  },
+  "roles": {
+    "planner": {
+      "tool": "kiro-cli",
+      "model": "claude-opus-4.6",
+      "description": "规划师 - 拆任务、定接口、写验收标准"
+    },
+    "executor": {
+      "primary": {
+        "tool": "codex",
+        "model": "gpt-5.5",
+        "description": "主执行者 - 默认处理中低复杂度任务"
+      },
+      "secondary": {
+        "tool": "kiro-cli",
+        "model": "claude-sonnet-4.6",
+        "description": "辅执行者 - 高复杂度/算法/架构任务"
+      },
+      "routing": "自动评估task-card复杂度信号，>=3用辅执行者"
+    },
+    "auditor": {
+      "tool": "codebuddy",
+      "model": "glm-5.1",
+      "description": "审计员 - 独立验证",
+      "token_exhausted_action": "停止并提示换账号：npm uninstall/install @tencent-ai/codebuddy-code"
+    }
+  },
+  "workflow": {
+    "max_reject": 3,
+    "archive_on_stage_complete": true,
+    "steps_source": "dev-steps/stages-index.json",
+    "token_optimization": "prompt只传文件路径索引，AI自行按需读取"
+  },
+  "context_management": {
+    "max_turns": {
+      "planner": 8,
+      "executor": 20,
+      "auditor": 12
+    },
+    "code_map_max_lines": 150,
+    "prompt_budget_tokens": 2000,
+    "reject_new_conversation": true,
+    "partial_on_turn_limit": true,
+    "partial_triggers_split": true,
+    "inline_extraction": true,
+    "auditor_task_card_sections": [3, 5],
+    "executor_reads_full_task_card": true,
+    "ai_reads_only": ["quickref.md", "source files in self-check"],
+    "ai_never_reads": ["workflow.md", "*-instructions.md", "PROGRESS.md", "dev-steps/", "archive/"]
+  }
+}

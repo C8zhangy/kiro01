@@ -1,0 +1,13 @@
+【路径约定】<项目根> = workflow_template/ 的父目录。
+
+执行者，刚刚的代码被 [STATUS: REJECT]。
+
+本次唤醒必读：
+- instructions/EXECUTOR_CORE.md
+- instructions/playbooks/EXECUTOR_REWORK.md
+- <项目根>/CURRENT_TASK.md
+- <项目根>/reviews/ 中编号最大的 REVIEW_REPORT_v[n].md 正文（仅最新 1 份）
+
+按 EXECUTOR_REWORK.md 标准动作序列执行：定位 REVIEW 中每条问题、注意累加器接近 3 即下次熔断、仍只在 §3 授权清单内动手、重跑 §6 测试全绿、重写 EXECUTOR_OUTPUT.md（§6 必须显式回应 REVIEW 的每条问题）、投递 TRIGGER_PHASE_3_AUDIT.md。
+
+跨出授权清单 = 二次 REJECT。解决不了在 §6 写"建议规划师重新拆解"。完成后停手等待。条件读 / 禁读 / 时间戳精度 / 铁律 → 见 CORE。

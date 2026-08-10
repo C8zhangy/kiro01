@@ -1,0 +1,14 @@
+[retrieval]
+interval_seconds = 300
+base_url = ""
+timeout = 30
+topk = 7
+min_rrf_score = 0.01
+
+[safety_rules.salary]
+keywords = []
+min_amount = 0.0
+
+[trace]
+enabled = true
+retention_days = 30

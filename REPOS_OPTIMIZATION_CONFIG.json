@@ -1,0 +1,237 @@
+[
+  {
+    "repo": "three-role-orchestrator",
+    "status": "主力核心 (Core Active)",
+    "category": "AI 自动化与多 Agent 编排",
+    "suggested_description": "🤖 三角色 AI 自动化编排器 (Planner-Executor-Auditor) | 支持 Claude/Codex/Kiro/GLM CLI 调度、状态机闭环与失败自愈",
+    "suggested_topics": [
+      "multi-agent",
+      "ai-agents",
+      "workflow-automation",
+      "claude-opus",
+      "codex",
+      "orchestration",
+      "powershell",
+      "developer-tools"
+    ],
+    "action_items": [
+      "补充 Release 中附带的示例任务配置文件",
+      "在 README 顶部添加动图或流程图演示（已具备良好说明文档）"
+    ]
+  },
+  {
+    "repo": "automation",
+    "status": "通用插件 (Portable Module)",
+    "category": "AI 自动化与多 Agent 编排",
+    "suggested_description": "⚡ 可移植的多角色 AI 协作开发框架 | 复制即可用，内置 Watchdog 状态机、失败自愈、IDE Hook 闭环",
+    "suggested_topics": [
+      "agent-framework",
+      "ai-coding",
+      "watchdog",
+      "self-healing",
+      "automation-framework",
+      "productivity"
+    ],
+    "action_items": [
+      "在 README 中突出展示与 three-role-orchestrator 的关系（此为即拷即用的嵌入式模块）",
+      "提供快速复制脚本或 npm/pip 快捷导入说明"
+    ]
+  },
+  {
+    "repo": "workflow",
+    "status": "核心规范与脚手架 (SOP & Scaffold)",
+    "category": "AI 自动化与多 Agent 编排",
+    "suggested_description": "📐 通用 AI 协作开发工作流 V6.0 | 规划师-执行者-审计员-大总管四角协同，文件驱动总线与防注入规范",
+    "suggested_topics": [
+      "ai-workflow",
+      "multi-agent-system",
+      "prompt-engineering",
+      "software-engineering",
+      "ai-sop",
+      "specification"
+    ],
+    "action_items": [
+      "为 `bootstrap.bat` 添加详细的执行参数说明与前置条件排错 FAQ"
+    ]
+  },
+  {
+    "repo": "Agents.md",
+    "status": "标准规范模版 (Standard Spec)",
+    "category": "AI 规则与提示词工程",
+    "suggested_description": "🧠 结合 Karpathy 理念与第一性原理的通用 AI Agent 编码准则模版 (AGENTS.md)",
+    "suggested_topics": [
+      "agents-md",
+      "karpathy-prompt",
+      "first-principles",
+      "system-prompt",
+      "cursor-rules",
+      "claude-md"
+    ],
+    "action_items": [
+      "创建根目录 `README.md`，说明如何将此文件命名并放置到任意新项目根目录作为 AI 的核心引导准则"
+    ]
+  },
+  {
+    "repo": "RulsForMe",
+    "status": "核心方法论 (Methodology)",
+    "category": "AI 规则与提示词工程",
+    "suggested_description": "📜 AI 辅助开发分层规则体系方法论 | 按需分层加载、极致节省 Token、消除幻觉的 AI 协同准则",
+    "suggested_topics": [
+      "ai-rules",
+      "context-optimization",
+      "token-saving",
+      "prompt-engineering",
+      "best-practices",
+      "cursorrules"
+    ],
+    "action_items": [
+      "创建根目录 `README.md` 提取精华摘要，并提供不同 IDE (Cursor, Kiro, Claude Code) 的配置指南"
+    ]
+  },
+  {
+    "repo": "jianxiaohe_workflow",
+    "status": "旗舰项目 (Flagship Solution)",
+    "category": "智慧金融与流水分析",
+    "suggested_description": "💼 监小盒 5.0 (JianXiaoHe) | 智能银行流水清洗、分类归纳、对公对私交易特征挖掘与自动化报表系统",
+    "suggested_topics": [
+      "bank-statement",
+      "financial-analysis",
+      "data-cleaning",
+      "transaction-classification",
+      "python",
+      "fintech"
+    ],
+    "action_items": [
+      "编写一份精美的根目录 `README.md`，包含系统核心功能架构图、支持的银行模板列表、一键运行步骤",
+      "在 Releases 中提供预打包版或演示 Demo 截图"
+    ]
+  },
+  {
+    "repo": "jixiaohe2026",
+    "status": "开箱即用桌面工具 (Ready-to-use GUI)",
+    "category": "智慧金融与流水分析",
+    "suggested_description": "🔍 纪小盒 | 桌面端银行卡 BIN 码快速查询与归属地/机构识别工具，支持全局快捷键悬浮窗与云端同步",
+    "suggested_topics": [
+      "bin-lookup",
+      "bank-card",
+      "desktop-app",
+      "python-gui",
+      "bmob",
+      "productivity-tool"
+    ],
+    "action_items": [
+      "在 GitHub Releases 发布 `jixiaohe.exe` 安装包/便携包，让非 Python 开发者点击即可下载使用",
+      "完善 GitHub Pages 站点 (https://mountopjh.github.io/jixiaohe2026/)"
+    ]
+  },
+  {
+    "repo": "jinghe",
+    "status": "实用桌面工具 (Productivity Tool)",
+    "category": "系统与生产力工具",
+    "suggested_description": "🔄 镜合 (JingHe) | 极速文件夹双向同步与镜像备份工具，支持多策略比对、日志追踪与一键打包 EXE",
+    "suggested_topics": [
+      "file-sync",
+      "folder-mirror",
+      "backup-tool",
+      "python",
+      "pyinstaller",
+      "windows-tool"
+    ],
+    "action_items": [
+      "创建 `README.md`（当前缺失），从 `START_HERE.md` 中提取精髓，增加软件截图和打包下载地址",
+      "在 Releases 中上传已编译好的 `镜合.exe`"
+    ]
+  },
+  {
+    "repo": "Htmlbl",
+    "status": "轻量前端资产 (Frontend Portal)",
+    "category": "Web 工具与知识库",
+    "suggested_description": "🌐 纯前端轻量化资源导航与知识库门户 | 基于 Excel 零后端驱动，支持拼音模糊搜索与高颜值玻璃质感 UI",
+    "suggested_topics": [
+      "navigation-portal",
+      "frontend",
+      "sheetjs",
+      "glassmorphism",
+      "pinyin-search",
+      "github-pages"
+    ],
+    "action_items": [
+      "开启 GitHub Pages，让所有人可以直接在线访问 Demo",
+      "创建 `README.md` 说明如何通过编辑 Excel 文件自定义导航网站内容"
+    ]
+  },
+  {
+    "repo": "wechat-file-sync",
+    "status": "孵化中工具 (Incubating)",
+    "category": "系统与生产力工具",
+    "suggested_description": "📱 微信传输助手文件与公众号文章本地归类整理器 | 自动化归档、本地全文索引与私密备份",
+    "suggested_topics": [
+      "wechat-backup",
+      "file-management",
+      "article-archiver",
+      "automation",
+      "data-archival"
+    ],
+    "action_items": [
+      "补充技术选型方案（如基于 UI 自动化或抓包代理），更新 README 规划路标 (Roadmap)"
+    ]
+  },
+  {
+    "repo": "WPS_jixiaohe",
+    "status": "生态扩展仓库 (Ecosystem Addon)",
+    "category": "智慧金融与流水分析",
+    "suggested_description": "📊 监小盒 WPS 表格插件 | 将智能银行流水清洗与交易分类算法内嵌至 WPS Office 表格",
+    "suggested_topics": [
+      "wps-addon",
+      "excel-plugin",
+      "office-automation",
+      "bank-statement",
+      "javascript"
+    ],
+    "action_items": [
+      "补充初始 README 说明与架构设计图，说明与监小盒内核的对接方案"
+    ]
+  },
+  {
+    "repo": "CPBank-2026",
+    "status": "专项/演进合并建议 (Merge/Archive Candidate)",
+    "category": "智慧金融与流水分析",
+    "suggested_description": "🏦 央地银行流水专项清理与分类引擎（监小盒专项模块）",
+    "suggested_topics": [
+      "bank-flow",
+      "data-cleaning",
+      "fintech"
+    ],
+    "action_items": [
+      "建议如果与 `jianxiaohe_workflow` 重合，可将其作为子模块合并入监小盒，或作为专项规则库发布说明"
+    ]
+  },
+  {
+    "repo": "human_workflow",
+    "status": "历史/参考规范 (Reference/Archive)",
+    "category": "AI 自动化与多 Agent 编排",
+    "suggested_description": "👥 人机协同开发工作流与 Kiro 规范配置历史归档",
+    "suggested_topics": [
+      "human-in-the-loop",
+      "workflow-design",
+      "kiro-rules"
+    ],
+    "action_items": [
+      "补充 README 说明其与 `workflow` / `automation` 的演进关系，若已并入最新版可标注归档说明"
+    ]
+  },
+  {
+    "repo": "Kiro_kezhuanzhai",
+    "status": "规划中 (Planned)",
+    "category": "专项业务与量化",
+    "suggested_description": "📈 基于 Kiro 工作流的可转债量化分析与交易辅助策略库",
+    "suggested_topics": [
+      "convertible-bonds",
+      "quant-trading",
+      "python-finance"
+    ],
+    "action_items": [
+      "补充初步思路 README，或先设为 Private 直至代码初版完成"
+    ]
+  }
+]

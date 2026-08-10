@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+logs/
+dist/
+build/
+build_verify_*/
+dist_debug/
+dist_verify_*/
+*.spec
+tests/integration/_smoke_tmp/
+
+# 调试产物
+debug_*.txt
+debug_*.py
+test_output*.txt
+0001ICO图/
+
+# 备份文件
+*.bak.*
+
+# IDE / Kiro
+.kiro/steering/*.bak.*

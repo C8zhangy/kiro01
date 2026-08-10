@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "故障自动恢复",
+  "description": "仅当编排器写入故障信号文件时触发，自动诊断并恢复。不会在正常运行时消耗token。",
+  "version": "1",
+  "when": {
+    "type": "fileCreated",
+    "patterns": [
+      "automation/fault_signal.json"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "编排器报告了故障。读取 automation/fault_signal.json 获取 task_id、failure_type、failure_reason。然后按以下策略处理：1) TIMEOUT 或误报的 AUTH_ERROR（reason 包含'403'或'关键词'）→ 执行 resume.ps1 -TaskId {task_id} -State CODING，然后重启 orchestrator_v2.ps1 -RunAll。2) MAX_RETRIES_EXCEEDED → 读取该步骤的 audit.md 了解问题，尝试手动修复代码（如文件超行数则拆分），然后 resume 并重启。3) 真正的 AUTH_ERROR（reason 提到 token expired/quota exceeded）→ 不自动恢复，只通知用户需要换账号。处理完成后删除 fault_signal.json。"
+  }
+}

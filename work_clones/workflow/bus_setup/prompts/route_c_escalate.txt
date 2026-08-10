@@ -1,0 +1,13 @@
+规划师，本工单已触发熔断 [STATUS: ESCALATE]。Webhook 告警已推送（如配置）。
+
+本次唤醒必读：
+- instructions/PLANNER_CORE.md
+- instructions/playbooks/PLANNER_ESCALATE.md
+- instructions/playbooks/PLANNER_FIRST_PRINCIPLES.md（救火工单强制重做第一性原理）
+- <项目根>/plan/PLAN_INDEX.md
+- <项目根>/docs/EXECUTION_PLAN.md
+- <项目根>/reviews/ 中编号最大的 REVIEW_REPORT_v[n].md 正文（仅最新 1 份）
+
+按 PLANNER_ESCALATE.md 的标准动作序列执行：识别症结类型 → 若是"方案与实际对不上"就停手等人工修订 → PLAN_INDEX 熔断 +1 → 加载 FIRST_PRINCIPLES 重写 CURRENT_TASK.md（§1 含锚点 + 失败原因复盘、§5 三步法重做、task_id 不变版本号 V↑）→ 投递 TRIGGER_PHASE_2_EXECUTE.md。
+
+救火不重做第一性原理 = 大概率二次熔断。完成后停手等待。条件读 / 禁读 / 时间戳精度 / 铁律 → 见 CORE。

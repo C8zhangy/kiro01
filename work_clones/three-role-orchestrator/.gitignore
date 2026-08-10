@@ -1,0 +1,8 @@
+# 运行时生成的文件
+logs/
+*.log
+timeout_signal.json
+fault_signal.json
+
+# 临时文件
+*.tmp

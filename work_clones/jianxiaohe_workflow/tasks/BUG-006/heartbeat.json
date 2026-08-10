@@ -1,0 +1,12 @@
+{
+  "task_id": "BUG-006",
+  "agent": "审计员/codebuddy",
+  "pid": 22300,
+  "state": "completed",
+  "started_at": "2026-05-24 10:34:22",
+  "last_output_at": null,
+  "last_file_change_at": null,
+  "last_heartbeat_at": "2026-05-24 10:35:32",
+  "stdout_tail": "- 阻塞性问题 0，一般性 1（`_resolve_config_dir` 缺 docstring，私有函数不阻塞）\n\n**PASS**\n\n状态已更新：`status.md` → done，`status.json` → DONE。",
+  "stderr_tail": ""
+}

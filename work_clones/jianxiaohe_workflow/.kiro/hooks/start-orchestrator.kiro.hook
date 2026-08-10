@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "启动编排器",
+  "description": "一键启动编排器v2（含watchdog），在Kiro的Agent Hooks面板点击即可运行",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "pwsh -ExecutionPolicy Bypass -File \".\\automation\\orchestrator_v2.ps1\" -RunAll",
+    "timeout": 0
+  }
+}

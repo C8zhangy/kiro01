@@ -1,0 +1,12 @@
+{
+  "task_id": "BUG-002",
+  "agent": "审计员/codebuddy",
+  "pid": 13784,
+  "state": "completed",
+  "started_at": "2026-05-24 09:23:18",
+  "last_output_at": null,
+  "last_file_change_at": null,
+  "last_heartbeat_at": "2026-05-24 09:24:48",
+  "stdout_tail": "- 阻塞性问题：0\n- 一般性问题：2（G1: `main()` 签名加了可选参数；G2: 新增 `_show_startup_error` 弹窗超出字面范围但属诊断合理附属）\n- 任务卡所有验收项全部满足，仅改 `app_entry_main.py`，日志仅用标准库，5项诊断内容（解释器启动/import结果/mutex状态/config加载/异常traceback）均已实现\n\n已写入 `tasks/BUG-002/audit.md`，状态已更新为 `done`。",
+  "stderr_tail": ""
+}

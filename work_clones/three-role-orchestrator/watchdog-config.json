@@ -1,0 +1,19 @@
+{
+  "interval_sec": 30,
+  "thresholds": {
+    "no_output_sec": 300,
+    "no_file_change_sec": 600,
+    "hard_timeout_sec": 900
+  },
+  "max_retries": {
+    "default": 3,
+    "timeout": 2,
+    "auth_error": 0,
+    "test_failed": 3,
+    "review_rejected": 3
+  },
+  "notifications": {
+    "on_need_human": true,
+    "log_file": "automation/logs/watchdog_{date}.log"
+  }
+}

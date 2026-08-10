@@ -1,0 +1,108 @@
+{
+  "task_id": "5.2-intake-panel",
+  "state": "REVIEWING",
+  "current_agent": "codebuddy-glm-5.1",
+  "current_step": "",
+  "retry_count": 2,
+  "max_retries": 3,
+  "started_at": "2026-05-24 05:15:25",
+  "updated_at": "2026-05-24 05:42:29",
+  "last_output_at": null,
+  "last_file_change_at": null,
+  "failure_type": "AUTH_ERROR",
+  "failure_reason": "codex AUTH_ERROR",
+  "next_action": null,
+  "history": [
+    {
+      "from": null,
+      "agent": "",
+      "time": "2026-05-24 05:15:25",
+      "reason": "init",
+      "to": "REVIEW_REJECTED"
+    },
+    {
+      "from": "REVIEW_REJECTED",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 06:10:00",
+      "reason": "audit: 4 blocking issues (B-1 conflict attempt always=1, B-2 file 306>300 lines, B-3 _build_sample_rows 120>50 lines, B-4 prepare_intake_file 80>50 lines)",
+      "to": "rejected_to_executor"
+    },
+    {
+      "from": "rejected_to_executor",
+      "to": "FIXING",
+      "reason": "人工恢复",
+      "agent": "human",
+      "time": "2026-05-24 05:28:29"
+    },
+    {
+      "reason": "第1次执行",
+      "to": "CODING",
+      "agent": "codex (GPT 5.5)",
+      "time": "2026-05-24 05:28:42",
+      "from": "FIXING"
+    },
+    {
+      "from": "CODING",
+      "to": "REVIEWING",
+      "reason": "executor: tests passed, ready for audit",
+      "agent": "codex (GPT 5.5)",
+      "time": "2026-05-24 05:31:12"
+    },
+    {
+      "reason": "",
+      "to": "NEED_HUMAN",
+      "agent": "codex (GPT 5.5)",
+      "time": "2026-05-24 05:34:36",
+      "from": "REVIEWING"
+    },
+    {
+      "reason": "开始审计",
+      "to": "REVIEWING",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 05:34:37",
+      "from": "NEED_HUMAN"
+    },
+    {
+      "reason": "audit: PASS (0 blocking, 2 general)",
+      "to": "DONE",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 06:25:00",
+      "from": "REVIEWING"
+    },
+    {
+      "reason": "审计拒绝",
+      "to": "REVIEW_REJECTED",
+      "agent": "审计员",
+      "time": "2026-05-24 05:38:03",
+      "from": "DONE"
+    },
+    {
+      "reason": "第1次返工",
+      "to": "FIXING",
+      "agent": "orchestrator",
+      "time": "2026-05-24 05:38:03",
+      "from": "REVIEW_REJECTED"
+    },
+    {
+      "reason": "第2次执行",
+      "to": "CODING",
+      "agent": "codex (GPT 5.5)",
+      "time": "2026-05-24 05:38:03",
+      "from": "FIXING"
+    },
+    {
+      "reason": "",
+      "to": "NEED_HUMAN",
+      "agent": "codex (GPT 5.5)",
+      "time": "2026-05-24 05:42:29",
+      "from": "CODING"
+    },
+    {
+      "reason": "开始审计",
+      "to": "REVIEWING",
+      "agent": "codebuddy-glm-5.1",
+      "time": "2026-05-24 05:42:29",
+      "from": "NEED_HUMAN"
+    }
+  ]
+}

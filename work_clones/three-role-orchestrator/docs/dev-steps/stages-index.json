@@ -1,0 +1,12 @@
+{
+  "_comment": "步骤索引 — 编排器按此顺序执行。请根据你的项目自定义。complexity: 1-2 用 GPT, >=3 用 Sonnet",
+  "steps": [
+    {
+      "id": "1.1-example",
+      "title": "示例步骤（请替换）",
+      "stage": 1,
+      "source": "stage-1-example.md",
+      "complexity": 2
+    }
+  ]
+}

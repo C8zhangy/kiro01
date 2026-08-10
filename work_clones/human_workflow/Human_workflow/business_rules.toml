@@ -1,0 +1,144 @@
+# --- 监小盒 V4.0 Python 业务规则配置 (程序业务专用) ---
+
+[header_probe]
+minimum_keyword_matches = 5
+keywords = [
+    "银行名称",
+    "姓名",
+    "账号",
+    "卡号",
+    "交易日期",
+    "交易类型",
+    "交易摘要",
+    "交易备注",
+    "交易渠道",
+    "收入",
+    "开支",
+    "余额",
+    "对方姓名",
+    "对方卡号",
+    "对方账号",
+    "对方银行",
+    "交易机构名称",
+    "交易流水号",
+    "交易场所",
+]
+
+[feature_columns.transaction_type]
+display_name = "*交易分类"
+canonical_name = "交易类型"
+required = true
+blocking = true
+candidates = ["*交易分类", "交易分类", "交易类型", "借贷标志", "收支类型"]
+
+[feature_columns.transaction_info]
+display_name = "*交易信息"
+canonical_name = "交易信息"
+required = true
+blocking = true
+candidates = ["*交易信息", "交易信息", "交易摘要", "摘要", "Memo"]
+
+[feature_columns.transaction_summary]
+display_name = "交易摘要"
+canonical_name = "交易摘要"
+required = false
+candidates = ["交易摘要", "摘要"]
+
+[feature_columns.transaction_memo]
+display_name = "交易备注"
+canonical_name = "交易备注"
+required = false
+candidates = ["交易备注", "备注", "Memo"]
+
+[feature_columns.transaction_channel]
+display_name = "交易渠道"
+canonical_name = "交易渠道"
+required = false
+candidates = ["交易渠道", "渠道"]
+
+[feature_columns.transaction_location]
+display_name = "交易场所"
+canonical_name = "交易场所"
+required = false
+candidates = ["交易场所", "场所"]
+
+[feature_columns.counterparty_name]
+display_name = "对方姓名"
+canonical_name = "对方姓名"
+required = false
+candidates = ["对方姓名"]
+
+[feature_columns.transaction_org_name]
+display_name = "交易机构名称"
+canonical_name = "交易机构名称"
+required = false
+candidates = ["交易机构名称"]
+
+[feature_columns.counterparty_bank]
+display_name = "对方银行"
+canonical_name = "对方银行"
+required = false
+candidates = ["对方银行"]
+
+[feature_columns.counterparty_account]
+display_name = "对方账号"
+canonical_name = "对方账号"
+required = false
+candidates = ["对方账号", "Account_No", "Account_ID"]
+
+[feature_columns.counterparty_card]
+display_name = "对方卡号"
+canonical_name = "对方卡号"
+required = false
+candidates = ["对方卡号"]
+
+[feature_columns.income_amount]
+display_name = "收入"
+canonical_name = "收入"
+required = false
+candidates = ["收入", "收入金额", "贷方发生额", "存入金额"]
+
+[feature_columns.expense_amount]
+display_name = "支出"
+canonical_name = "支出"
+required = false
+candidates = ["支出", "开支", "支出金额", "借方发生额"]
+
+[feature_columns.amount]
+display_name = "交易金额"
+canonical_name = "交易金额"
+required = true
+blocking = false
+candidates = ["交易金额", "发生额", "金额", "amount"]
+
+[feature_columns.account_key]
+display_name = "账号"
+canonical_name = "账号"
+required = true
+blocking = false
+candidates = [
+    "账号",
+    "账户号",
+    "账户",
+    "卡号",
+    "对方账号",
+    "对方卡号",
+    "Account_No",
+    "Account_ID",
+]
+
+[feature_columns.event_time]
+display_name = "交易时间"
+canonical_name = "交易时间"
+required = true
+blocking = false
+candidates = [
+    "交易时间",
+    "交易日期",
+    "交易日期时间",
+    "记账时间",
+    "记账日期",
+    "入账时间",
+    "Timestamp",
+    "timestamp",
+]

@@ -1,0 +1,24 @@
+{
+  "task_id": "5.1-main-window",
+  "state": "DONE",
+  "current_agent": "",
+  "current_step": "",
+  "retry_count": 0,
+  "max_retries": 3,
+  "started_at": "2026-05-24 05:28:42",
+  "updated_at": "2026-05-24 05:28:42",
+  "last_output_at": null,
+  "last_file_change_at": null,
+  "failure_type": null,
+  "failure_reason": null,
+  "next_action": null,
+  "history": [
+    {
+      "reason": "init",
+      "to": "DONE",
+      "agent": "",
+      "time": "2026-05-24 05:28:42",
+      "from": null
+    }
+  ]
+}

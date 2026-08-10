@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.pyd
+
+# Local markdown docs (keep locally, don't push to GitHub)
+*.md
+
+# Local-only documents (keep locally, don't push to GitHub)
+开发进度_task.md
+架构方案_implementation_plan.md
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Local database (not to be uploaded)
+bin_database.db
+
+# User settings (contains saved password - do NOT upload)
+settings.json
+
+# Logs
+*.log
+logs/
+
+# Playwright browsers cache
+playwright_cache/
+
+# Build outputs
+dist/
+build/
+*.spec
+*.exe
+
+# Temp
+*.tmp
+*.bak
+
+# OS
+Thumbs.db
+.DS_Store
