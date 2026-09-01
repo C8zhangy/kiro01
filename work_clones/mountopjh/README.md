@@ -25,10 +25,11 @@ graph TD
     Root --> B[📊 智慧金融与银行流水分析工具链]
     Root --> C[🛠️ 生产力与桌面实用工具]
     
-    A --> A1[three-role-orchestrator: 三角色 CLI 编排器]
-    A --> A2[automation: 可移植 AI 自动化闭环模块]
-    A --> A3[workflow: V6.0 多角色开发规范与总线]
-    A --> A4[Agents.md & RulsForMe: AI 编程准则与 Token 优化规则]
+    A --> A1[three-role-orchestrator / ai-dev-orchestrator: 三角色 CLI 编排系统]
+    A --> A2[ai-project-bootstrap: 通用 AI 项目启动与上下文治理器]
+    A --> A3[automation: 可移植 AI 自动化闭环模块]
+    A --> A4[workflow: V6.0 多角色开发规范与总线]
+    A --> A5[Agents.md & RulsForMe: AI 编程准则与 Token 优化规则]
     
     B --> B1[jianxiaohe_workflow: 监小盒 5.0 核心流水智能分析系统]
     B --> B2[jixiaohe2026: 纪小盒 银行BIN码与机构快速查询器]
@@ -47,11 +48,14 @@ graph TD
 
 | 仓库名称 | 定位与核心功能 | 核心语言 / 技术 | 推荐场景 |
 | :--- | :--- | :--- | :--- |
+| [**ai-project-bootstrap**](https://github.com/mountopjh/ai-project-bootstrap) | **通用 AI 项目启动器**：零 Token 消耗、三层分层上下文地图 (PROJECT_INDEX, DEVELOPMENT_MAP, CODE_MAP) 与本地对话自动归档脚手架。 | `PowerShell` / `JSON` | 任意新项目一键完成 AI Agent 上下文治理与规范搭建 |
+| [**ai-dev-orchestrator**](https://github.com/mountopjh/ai-dev-orchestrator) | **三角色 AI 自动化开发编排系统**：规划者(Planner)-执行者(Executor)-审计员(Auditor) 闭环、自动故障恢复与 Watchdog 监控。 | `PowerShell` / CLI | 独立启动多 AI 模型协作开发大型复杂工程 |
 | [**three-role-orchestrator**](https://github.com/mountopjh/three-role-orchestrator) | **三角色自动化编排 CLI**：支持 Kiro、Codex、CodeBuddy、Claude Opus/Sonnet、GLM 等多模型调度，具备状态机与失败自愈。 | `PowerShell` / CLI | 独立启动多模型协作开发大型复杂工程 |
 | [**automation**](https://github.com/mountopjh/automation) | **可移植 AI 自动化内核**：复制到任何项目根目录即可直接使用，内置 Watchdog 看门狗与 IDE Hook 闭环。 | `PowerShell` / Scripts | 快速植入已有项目，提升日常写代码自动化度 |
 | [**workflow**](https://github.com/mountopjh/workflow) | **通用 AI 协作开发规范 V6.0**：文件驱动通信、`.tmp` 原子重命名、抗提示注入、3次驳回熔断机制。 | `Python` / Batch / Docs | 团队多角色 AI 研发标准 SOP 与初始化脚手架 |
 | [**RulsForMe**](https://github.com/mountopjh/RulsForMe) | **AI 辅助开发分层规则方法论**：按需分层加载规则，极致节省 Token，严格约束 AI 编码行为。 | `Markdown` / Rules | 适用于 Cursor / Kiro / Claude Code 的全局规则设定 |
 | [**Agents.md**](https://github.com/mountopjh/Agents.md) | **Karpathy + 第一性原理 Agent 规则规范**：从底层业务目标推导实现的顶层思维原则。 | `Markdown` / Prompts | 作为通用项目根目录下的 `AGENTS.md` 基础模版 |
+| [**kiro-chat-archiver**](https://github.com/mountopjh/kiro-chat-archiver) | **Kiro / AI 对话历史自动归档与双地图戳标记工具**：零 Token 消耗、防卡死 Hook 静默退出、自动清洗首句关键词生成 Markdown。 | `PowerShell` / Kiro Hook | Kiro IDE 对话历史极速沉淀与自动化归档 |
 
 ---
 
